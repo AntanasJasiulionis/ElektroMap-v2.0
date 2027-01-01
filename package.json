@@ -1,0 +1,36 @@
+{
+  "name": "elektromap",
+  "version": "2.0.0",
+  "description": "distance calculation between powerstations and project coordinates",
+  "homepage": "https://github.com/AntanasJasiulionis/ElektroMap-v2.0#readme",
+  "bugs": {
+    "url": "https://github.com/AntanasJasiulionis/ElektroMap-v2.0/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AntanasJasiulionis/ElektroMap-v2.0.git"
+  },
+  "license": "ISC",
+  "author": "Antanas Jasiulionis",
+  "type": "module",
+  "default": "index.html",
+  "browserslist": [
+    "Chrome >= 55",
+    "Firefox >= 52",
+    "Edge >= 15",
+    "Safari >= 11",
+    "ios_saf >= 11",
+    "Opera >= 42"
+  ],
+  "scripts": {
+    "start": "parcel index.html --target default",
+    "build": "parcel build index.html --dist-dir ./dist"
+  },
+  "devDependencies": {
+    "parcel": "^2.16.4"
+  },
+  "dependencies": {
+    "core-js": "^3.52.0",
+    "regenerator-runtime": "^0.14.1"
+  }
+}
